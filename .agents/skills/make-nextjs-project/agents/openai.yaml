@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Next.js Project"
+  short_description: "Build or scaffold a Next.js project"
+  default_prompt: "Inspect this workspace. If it is not a Next.js project, ask whether to initialize one in a temporary folder, merge it here without overwriting existing files, remove the temporary folder, and continue with my requested page or feature without stopping at intermediate milestones."
